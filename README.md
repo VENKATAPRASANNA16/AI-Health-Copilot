@@ -1,3 +1,4 @@
+>>>>>>> main
 # 🩺 AI Health Copilot
 
 AI Health Copilot is a full-stack Generative AI-powered healthcare assistant designed to provide real-time, context-aware, and personalized health guidance based on user-reported symptoms.
@@ -306,3 +307,7 @@ AI & Big Data
 # 📄 License
 
 This project is developed for academic, research, and educational purposes.
+=======
+# AI-Health-Copilot
+AI Health Copilot is a full-stack Generative AI healthcare assistant that uses Retrieval-Augmented Generation (RAG), semantic search, and Large Language Models (LLMs) to provide real-time symptom analysis, risk assessment, personalized health guidance, dietary recommendations, and emergency warnings through a modern interactive web application.
+>>>>>>> bf38e3b518275ae6e3d7c799622e952e9d1491a3

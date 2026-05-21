@@ -297,10 +297,10 @@ Always seek advice from qualified healthcare professionals for serious or emerge
 
 # 👨‍💻 Author
 
-### Badi Venkata Prasanna             ### Sarthak Bansod Prabhakar
-Data Science and Cyber Security       AI & Big data
-
-
+### Badi Venkata Prasanna             
+Data Science and Cyber Security 
+### Sarthak Bansod Prabhakar
+AI & Big data
 
 ---
 

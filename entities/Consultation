@@ -1,0 +1,100 @@
+{
+  "name": "Consultation",
+  "type": "object",
+  "properties": {
+    "symptoms": {
+      "type": "string",
+      "description": "User-reported symptoms"
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "description": "AI-assessed risk level"
+    },
+    "possible_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of possible conditions"
+    },
+    "advice": {
+      "type": "string",
+      "description": "AI-generated health advice"
+    },
+    "diet_suggestions": {
+      "type": "string",
+      "description": "Diet and nutrition recommendations"
+    },
+    "precautions": {
+      "type": "string",
+      "description": "Precautionary steps"
+    },
+    "emergency_warning": {
+      "type": "string",
+      "description": "Emergency warning if applicable"
+    },
+    "full_response": {
+      "type": "string",
+      "description": "Full AI response text"
+    }
+  },
+  "required": [
+    "symptoms"
+  ],
+  "rls": {
+    "create": {
+      "$or": [
+        {
+          "created_by": "{{user.email}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "read": {
+      "$or": [
+        {
+          "created_by": "{{user.email}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "created_by": "{{user.email}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "created_by": "{{user.email}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}
